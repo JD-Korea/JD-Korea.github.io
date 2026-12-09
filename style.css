@@ -1,0 +1,30 @@
+/* CSS = 디자인 담당. "누구에게 { 어떤 모양을 }" 형식으로 씁니다. */
+
+/* body(페이지 전체)에 적용 */
+body {
+  max-width: 680px;        /* 내용 폭을 680px로 제한 → 읽기 편하게 */
+  margin: 40px auto;       /* 위아래 40px, 좌우 auto → 가운데 정렬 */
+  padding: 0 20px;         /* 화면 가장자리와 띄우기 */
+  font-family: sans-serif; /* 글꼴 */
+  line-height: 1.7;        /* 줄 간격 */
+  color: #f5d76e;          /* 글자색 (노란색) */
+  background: #1b2440;     /* 배경색 (어두운 남색) */
+}
+
+/* 큰 제목 */
+h1 {
+  margin-bottom: 0;
+}
+
+/* 섹션 제목 */
+h2 {
+  border-bottom: 2px solid #3a4670; /* 제목 아래 밑줄 (남색 계열) */
+  padding-bottom: 4px;
+}
+
+/* 맨 아래 영역 */
+footer {
+  margin-top: 60px;
+  color: #9aa3c0;          /* 연한 남색 */
+  font-size: 14px;
+}
